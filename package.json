@@ -23,9 +23,6 @@
     "prepare": "husky; pnpm run astro:sync",
     "pre-commit": "lint-staged"
   },
-  "engines": {
-    "node": "^24.0.0"
-  },
   "packageManager": "pnpm@11.2.2",
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
